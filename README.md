@@ -1,18 +1,18 @@
-<img src="assets/banniere.svg" width="100%" alt="Scott-sudi. Développeur multiplateforme : mobile, web et desktop. Passionné d'IA">
+<img src="assets/banner.svg" width="100%" alt="Scott-sudi. Cross-platform developer: mobile, web and desktop. Passionate about AI">
 
-<h2>À propos</h2>
+<h2>About me</h2>
 
-Développeur multiplateforme et passionné d'intelligence artificielle, je conçois des applications <b>mobiles, web et desktop</b>, de l'idée jusqu'à la mise en ligne.
+I'm a cross-platform developer with a passion for artificial intelligence. I build <b>mobile, web and desktop</b> applications, from the first idea to launch.
 
-L'IA est au cœur de ma façon de travailler. Elle me permet d'avancer plus vite, d'apprendre en continu et de passer d'une technologie à l'autre sans me limiter à un seul domaine. Ce qui compte pour moi : partir d'un vrai besoin et livrer un outil simple, rapide et agréable à utiliser.
+AI is at the heart of how I work. It helps me move faster, keep learning and switch between technologies without limiting myself to a single field. What matters to me: starting from a real need and delivering a tool that is simple, fast and enjoyable to use.
 
-<h2>Ce que je fais</h2>
+<h2>What I do</h2>
 
 <ul>
-<li><b>Mobile</b> : des applications Android et iOS.</li>
-<li><b>Web</b> : des sites, des plateformes de gestion et des API.</li>
-<li><b>Desktop</b> : des logiciels pour ordinateur.</li>
-<li><b>Intelligence artificielle</b> : l'IA au service du développement et de l'automatisation.</li>
+<li><b>Mobile</b>: Android and iOS apps.</li>
+<li><b>Web</b>: websites, management platforms and APIs.</li>
+<li><b>Desktop</b>: software for computers.</li>
+<li><b>Artificial intelligence</b>: using AI to speed up development and automate tasks.</li>
 </ul>
 
 <h2>Technologies</h2>
