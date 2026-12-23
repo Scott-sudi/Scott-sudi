@@ -1,16 +1,17 @@
-## Hi there 👋
+<img src="assets/banniere.svg" width="100%" alt="Scott-sudi. Développeur Python et Flutter, passionné d'intelligence artificielle">
 
-<!--
-**Scott-sudi/Scott-sudi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>À propos</h2>
 
-Here are some ideas to get you started:
+Développeur Python et Flutter, passionné d'intelligence artificielle.
+Je conçois des applications web et mobiles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>Technologies</h2>
+
+<table>
+<tr>
+<td align="center" width="90"><img src="assets/python.svg" width="44" height="44" alt=""><br>Python</td>
+<td align="center" width="90"><img src="assets/flutter.svg" width="44" height="44" alt=""><br>Flutter</td>
+<td align="center" width="90"><img src="assets/dart.svg" width="44" height="44" alt=""><br>Dart</td>
+<td align="center" width="90"><img src="assets/blender.svg" width="44" height="44" alt=""><br>Blender</td>
+</tr>
+</table>
